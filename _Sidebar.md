@@ -11,7 +11,7 @@ pre-onboarding-8th-3-4</li>
   </ul>
 <h1>🙋‍♂️Team</h1>
   <ul>
-    <li><a href="">👯 Team Members</a></li>
+    <li><a href="https://github.com/wanted-pre-onboarding-frontend-team4/pre-onboarding-8th-3-4/wiki/%ED%8C%80%EC%9B%90%EB%AA%85">👯 Team Members</a></li>
     <li><a href="">📔 Team rule</a></li>
     <li><a href="">💻 Framework & Library Version </a></li>
  </ul>
