@@ -1,7 +1,8 @@
 
 <h1>🏠Home</h1>
   <ul>
-    <li><a href="https://github.com/wanted-pre-onboarding-frontend-team4/pre-onboarding-8th-3-4/wiki">3-4</li>
+    <li><a href="https://github.com/wanted-pre-onboarding-frontend-team4/pre-onboarding-8th-3-4/wiki">
+pre-onboarding-8th-3-4</li>
   </ul>
 <h1>🗓Plan</h1>
   <ul>
