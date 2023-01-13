@@ -9,7 +9,7 @@ pre-onboarding-8th-3-4</li>
      <li><a href=">🛠 Skill Stack</a></li>
      <li><a href="">📄 DB Schema</a></li>
      <li><a href="">🗂 API</a></li>
-     <li><a href="">📓ProjectRequirement</a></li>
+     <li><a href="https://github.com/wanted-pre-onboarding-frontend-team4/pre-onboarding-8th-3-4/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%ED%98%84-%EC%82%AC%ED%95%AD">📓ProjectRequirement</a></li>
   </ul>
 <h1>🙋‍♂️Team</h1>
   <ul>
